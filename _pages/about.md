@@ -422,7 +422,7 @@ redirect_from:
 <p>(* denotes corresponding author; # denotes equal contribution; IF = Impact Factor)</p>
 
 <ol>
-  <li>Ya-Ru Zhao, Zhen Gao, <strong>Bao-Shan Wang</strong>*, &amp; Wai Sun Don. <a href="https://doi.org/10.1016/j.jcp.2026.115530">High-order physical-constraints-preserving common-weights A-WENO scheme for non-conservative five-equation model with stiffened gas EOS</a>. <em>Journal of Computational Physics</em>, 2027, 115530. (IF: 3.9)</li>
+  <li>Ya-Ru Zhao, Zhen Gao, <strong>Bao-Shan Wang</strong>*, &amp; Wai Sun Don. <a href="https://doi.org/10.1016/j.jcp.2026.115530">High-order physical-constraints-preserving common-weights A-WENO scheme for non-conservative five-equation model with stiffened gas EOS</a>. <em>Journal of Computational Physics</em>, 2027, 569(2), 115530. (IF: 3.9)</li>
   
   <li><strong>Bao-Shan Wang</strong>*. <a href="https://doi.org/10.1016/j.jcp.2026.115501">On wave speeds in the HLLC Riemann solver for the compressible two-medium flows with general equations of state</a>. <em>Journal of Computational Physics</em>, 2027, 569(2), 115501. (IF: 3.9)</li>
   
