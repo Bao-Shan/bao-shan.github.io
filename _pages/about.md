@@ -412,7 +412,7 @@ redirect_from:
 
 <ul>
   <li><strong>Programming:</strong> MATLAB, Fortran, LaTeX, Linux.</li>
-  <li><strong>WeChat public account</strong> "台劳公式" (3,200+ followers).</li>
+  <li><strong>WeChat public account</strong> "台劳公式" (3,400+ followers).</li>
 </ul>
 
 <!-- ===== PUBLICATIONS ===== -->
