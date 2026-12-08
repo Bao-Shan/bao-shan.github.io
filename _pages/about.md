@@ -373,7 +373,7 @@ redirect_from:
   <li><strong>Shandong Provincial Excellent Master's Thesis</strong> (2019).</li>
   <li><strong>National Scholarship for Master's Students</strong> (2017).</li>
   <li><strong>National First Prize</strong>, Postgraduate Mathematical Contest in Modeling (2016).</li>
-  <li><strong>Journal Referee</strong> for <em>Journal of Computational Physics</em> (29), <em>Applied Numerical Mathematics</em> (26), <em>Advances in Applied Mathematics and Mechanics</em> (10), <em>Communications in Nonlinear Science and Numerical Simulation</em> (6), <em>Computers &amp; Fluids</em> (6), and 19 other journals.</li>
+  <li><strong>Journal Referee</strong> for <em>Journal of Computational Physics</em> (33), <em>Applied Numerical Mathematics</em> (27), <em>Advances in Applied Mathematics and Mechanics</em> (13), <em>Communications in Nonlinear Science and Numerical Simulation</em> (9), <em>Journal of Computational and Applied Mathematics</em> (7), <em>Computers &amp; Fluids</em> (6), and other journals.</li>
 </ul>
 
 <!-- ===== TECHNICAL SKILLS ===== -->
